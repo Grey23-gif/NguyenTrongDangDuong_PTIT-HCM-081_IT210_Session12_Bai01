@@ -1,0 +1,11 @@
+Tại sao spring-boot-starter-web được gọi là một "Starter"?
+
+Thay vì bạn phải khai báo hàng loạt thư viện riêng lẻ
+Thì chỉ cần 1 starter, Spring Boot sẽ tự kéo về tất cả những gì cần thiết
+
+Nó giúp chúng ta không phải khai báo những thư viện nhỏ lẻ nào?
+Spring MVC
+Jackson (JSON)
+Validation
+Logging (Logback)
+Embedded Tomcat
